@@ -1,0 +1,23 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Lab06_2.MessageWindow"
+        Width="420"
+        Height="170"
+        CanResize="False"
+        ShowInTaskbar="False"
+        WindowStartupLocation="CenterOwner">
+  <Grid Margin="15" RowDefinitions="*,Auto">
+    <TextBlock x:Name="MessageTextBlock"
+               Grid.Row="0"
+               TextWrapping="Wrap"
+               VerticalAlignment="Center" />
+
+    <StackPanel Grid.Row="1"
+                Orientation="Horizontal"
+                HorizontalAlignment="Right"
+                Spacing="10">
+      <Button x:Name="OkButton" Width="90" Content="OK" Click="OnOkClick" />
+      <Button x:Name="CancelButton" Width="90" Content="Скасувати" Click="OnCancelClick" />
+    </StackPanel>
+  </Grid>
+</Window>

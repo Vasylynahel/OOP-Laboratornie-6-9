@@ -1,0 +1,14 @@
+/home/vasi/oop/Lab06_2/obj/Debug/net8.0-windows/Lab06_2.GeneratedMSBuildEditorConfig.editorconfig
+/home/vasi/oop/Lab06_2/obj/Debug/net8.0-windows/Lab06_2.AssemblyInfoInputs.cache
+/home/vasi/oop/Lab06_2/obj/Debug/net8.0-windows/Lab06_2.AssemblyInfo.cs
+/home/vasi/oop/Lab06_2/obj/Debug/net8.0-windows/Lab06_2.csproj.CoreCompileInputs.cache
+/home/vasi/oop/Lab06_2/bin/Debug/net8.0-windows/Lab06_2
+/home/vasi/oop/Lab06_2/bin/Debug/net8.0-windows/Lab06_2.deps.json
+/home/vasi/oop/Lab06_2/bin/Debug/net8.0-windows/Lab06_2.runtimeconfig.json
+/home/vasi/oop/Lab06_2/bin/Debug/net8.0-windows/Lab06_2.dll
+/home/vasi/oop/Lab06_2/bin/Debug/net8.0-windows/Lab06_2.pdb
+/home/vasi/oop/Lab06_2/obj/Debug/net8.0-windows/Lab06_2.dll
+/home/vasi/oop/Lab06_2/obj/Debug/net8.0-windows/refint/Lab06_2.dll
+/home/vasi/oop/Lab06_2/obj/Debug/net8.0-windows/Lab06_2.pdb
+/home/vasi/oop/Lab06_2/obj/Debug/net8.0-windows/Lab06_2.genruntimeconfig.cache
+/home/vasi/oop/Lab06_2/obj/Debug/net8.0-windows/ref/Lab06_2.dll

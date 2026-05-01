@@ -1,0 +1,34 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Lab06_2.MainWindow"
+        Title="Лабораторна робота №6_2"
+        Width="700"
+        Height="400"
+        CanResize="False"
+        WindowStartupLocation="CenterScreen">
+  <Grid Margin="10" ColumnDefinitions="*,110" RowDefinitions="*,Auto">
+    <TextBox x:Name="TownsInfoTextBox"
+             Grid.Column="0"
+             Grid.Row="0"
+             IsReadOnly="True"
+             AcceptsReturn="True"
+             TextWrapping="Wrap"
+             ScrollViewer.VerticalScrollBarVisibility="Auto" />
+
+    <StackPanel Grid.Column="1"
+                Grid.Row="0"
+                Margin="10,0,0,0"
+                Spacing="10">
+      <Button Content="Додати місто" Click="OnAddTownClick" />
+      <Button Content="Зберегти" Click="OnSaveClick" />
+      <Button Content="Завантажити" Click="OnLoadClick" />
+    </StackPanel>
+
+    <Button Grid.Column="1"
+            Grid.Row="1"
+            Margin="10,10,0,0"
+            HorizontalAlignment="Stretch"
+            Content="Закрити"
+            Click="OnCloseClick" />
+  </Grid>
+</Window>

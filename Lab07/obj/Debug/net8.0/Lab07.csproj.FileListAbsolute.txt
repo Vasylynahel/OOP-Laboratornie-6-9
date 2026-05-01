@@ -1,0 +1,14 @@
+/home/vasi/oop/Lab07/bin/Debug/net8.0/Lab07
+/home/vasi/oop/Lab07/bin/Debug/net8.0/Lab07.deps.json
+/home/vasi/oop/Lab07/bin/Debug/net8.0/Lab07.runtimeconfig.json
+/home/vasi/oop/Lab07/bin/Debug/net8.0/Lab07.dll
+/home/vasi/oop/Lab07/bin/Debug/net8.0/Lab07.pdb
+/home/vasi/oop/Lab07/obj/Debug/net8.0/Lab07.GeneratedMSBuildEditorConfig.editorconfig
+/home/vasi/oop/Lab07/obj/Debug/net8.0/Lab07.AssemblyInfoInputs.cache
+/home/vasi/oop/Lab07/obj/Debug/net8.0/Lab07.AssemblyInfo.cs
+/home/vasi/oop/Lab07/obj/Debug/net8.0/Lab07.csproj.CoreCompileInputs.cache
+/home/vasi/oop/Lab07/obj/Debug/net8.0/Lab07.dll
+/home/vasi/oop/Lab07/obj/Debug/net8.0/refint/Lab07.dll
+/home/vasi/oop/Lab07/obj/Debug/net8.0/Lab07.pdb
+/home/vasi/oop/Lab07/obj/Debug/net8.0/Lab07.genruntimeconfig.cache
+/home/vasi/oop/Lab07/obj/Debug/net8.0/ref/Lab07.dll

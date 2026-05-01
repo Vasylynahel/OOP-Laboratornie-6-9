@@ -1,0 +1,51 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Lab06_Avalonia.MainWindow"
+        Width="750" Height="500"
+        Title="Лабораторна">
+
+    <Grid Margin="10"
+      ColumnDefinitions="*,150"
+      RowDefinitions="Auto,Auto,Auto,*">
+
+    <!-- X1 -->
+    <StackPanel Orientation="Horizontal" Spacing="10">
+        <TextBlock Text="X1min"/>
+        <TextBox x:Name="tbx1min" Width="80"/>
+        <TextBlock Text="X1max"/>
+        <TextBox x:Name="tbx1max" Width="80"/>
+        <TextBlock Text="dX1"/>
+        <TextBox x:Name="tbdx1" Width="60"/>
+    </StackPanel>
+
+    <!-- X2 -->
+    <StackPanel Orientation="Horizontal" Spacing="10" Grid.Row="1">
+        <TextBlock Text="X2min"/>
+        <TextBox x:Name="tbx2min" Width="80"/>
+        <TextBlock Text="X2max"/>
+        <TextBox x:Name="tbx2max" Width="80"/>
+        <TextBlock Text="dX2"/>
+        <TextBox x:Name="tbdx2" Width="60"/>
+    </StackPanel>
+
+    <!-- статус -->
+    <TextBlock x:Name="tbStatus" Grid.Row="2" Foreground="DarkRed"/>
+
+    <!-- таблиця -->
+    <DataGrid x:Name="grid"
+              Grid.Row="3"
+              Grid.Column="0"
+              AutoGenerateColumns="True"
+              IsReadOnly="True"
+              GridLinesVisibility="All"
+              BorderThickness="1"/>
+
+    <!-- кнопки -->
+    <StackPanel Grid.Row="3" Grid.Column="1" Spacing="10" Margin="10,0,0,0">
+        <Button Content="Розрахувати" Click="Calc_Click"/>
+        <Button Content="Очистити" Click="Clear_Click"/>
+        <Button Content="Вийти" Click="Exit_Click"/>
+    </StackPanel>
+
+</Grid>
+</Window>
